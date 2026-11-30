@@ -1,0 +1,22 @@
+{
+  "name": "eventos-academicos-api",
+  "version": "1.0.0",
+  "description": "API de Gerenciamento de Eventos Acadêmicos (Node.js + Express + Supabase)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
