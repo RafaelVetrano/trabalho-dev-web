@@ -1,3 +1,9 @@
+# ALUNOS:
+  Rafael Vetrano Cairo - 841382
+  Guilherme Pazoti Neto - 841631
+
+
+
 # API – Gerenciamento de Eventos Acadêmicos
 
 Backend em **Node.js + Express** que expõe a tabela `eventos` do **Supabase (PostgreSQL)**. Hospedado no **Render**.
