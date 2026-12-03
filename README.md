@@ -8,6 +8,8 @@
 
 Backend em **Node.js + Express** que expõe a tabela `eventos` do **Supabase (PostgreSQL)**. Hospedado no **Render**.
 
+URL pública da API: https://eight41382-841631-eventos-academicos-api.onrender.com
+
 ## Rotas
 
 | Método | Rota       | Descrição                                  |
